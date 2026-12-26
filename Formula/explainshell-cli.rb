@@ -1,28 +1,28 @@
 class ExplainshellCli < Formula
   desc "Fast, offline-first CLI for explaining shell commands with OS-accurate docs"
   homepage "https://github.com/NatumeMituan/explainshell-cli"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.0/explain-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "be5f9c912e6749823bde9a8362035a4d23f3d9d025b01450bbca25d0c1413ccc"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.1/explain-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c8eee39199997974e835d51abd8378e358c5503df451a7aefee0512db3961f61"
     end
     on_intel do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.0/explain-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5f862bab2f551a4cc71f0628385046971096d80229bc1e3f821c54e4449ef188"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.1/explain-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "13bb475c2a45dd5a914148e7e0809deadbeab2440a42c6434d0e01c388675e47"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.0/explain-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9295bb37560374d26b08f6389202e8db07aaac74cc084ba6d71b072efb2f87b1"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.1/explain-v0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "82dc512b2006ad39edcb0a8e06e3ec077ff59685cfe439dfd1011dfc290dedea"
     end
     on_intel do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.0/explain-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d2b924871a80bb1d0e577ec51601760c9427bfd39e5ac3f7abf45d02acafe14d"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.1.1/explain-v0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9b5f5f2563b08c23a9b2b7d7153d187701ce26e285806e8afd65bdb50d2c839c"
     end
   end
 
