@@ -1,28 +1,28 @@
 class ExplainshellCli < Formula
   desc "Fast, offline-first CLI for explaining shell commands with OS-accurate docs"
   homepage "https://github.com/NatumeMituan/explainshell-cli"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.0/explain-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f202f1c5345d5ebe28a9a68a7482b207622246d4570165d8406a057dd23b95ea"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.1/explain-v0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "282d6b02a909ecb48ce290b5c57c9eacc830253e5d8c94668d1e8a535a65453d"
     end
     on_intel do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.0/explain-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c6591e57d631f6d2949d94596ee2b182d306a661f3bb88a64da17e8bee3d11f0"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.1/explain-v0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5fd0d840d889b13b82271d2ea7edbeae48ae7883c8f28dbc285f9f60ddb50baa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.0/explain-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1965bdb6dca0ae38742e871b30bf67a3afbb0d2e019473f1e99617f219005256"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.1/explain-v0.3.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "072e7c010479bca913fb8bd6cd9f169a45aeeeaad990d86373046b8900cc919b"
     end
     on_intel do
-      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.0/explain-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "93d5fa62ee1697a9b30f9cad6edcb314c7437607c30517b17d73bd5f0defde03"
+      url "https://github.com/NatumeMituan/explainshell-cli/releases/download/v0.3.1/explain-v0.3.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "35176bc0281f9bc69ae677dbff9b52638b1204b62222edf64f95f452c4573702"
     end
   end
 
@@ -36,17 +36,8 @@ class ExplainshellCli < Formula
 
   def caveats
     <<~EOS
-      To enable the optional inline command-buffer widget (default key: Alt-E),
-      add the line for your shell to your shell config:
-
-        # Zsh (~/.zshrc)
-        eval "$(explain init zsh)"
-
-        # Bash 4.0+ (~/.bashrc)
-        eval "$(explain init bash)"
-
-        # Fish (~/.config/fish/config.fish)
-        explain init fish | source
+      To set up shell integration, see:
+        https://github.com/NatumeMituan/explainshell-cli#shell-integration
     EOS
   end
 
